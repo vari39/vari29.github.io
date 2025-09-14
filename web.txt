@@ -1,0 +1,920 @@
+EDUCATION
+CORNELL UNIVERSITY   					                                                      		           Ithaca, NY
+Candidate for Bachelor of Science in Computer Science. Minor in Artificial Intelligence and Data Science   	          Anticipated graduation in Spring 2027
+*Relevant Coursework: Software Engineering, Data Structures and Algorithms, Discrete Math, Information Science, Linear Algebra, Machine Learning, Algorithms, Computational Genetics 
+PROFESSIONAL EXPERIENCE 
+Resilinc Summer Internship	  	        					         			        Fremont, CA  Artificial Intelligence and Data Science Summer Intern	 						   May 2025 – August 2025
+Designed and deployed production-grade Python pipelines integrating real-time supply chain disruption data from global news sources into scalable AWS cloud infrastructure
+Developed event type classification model with Scikit-learn and TfidfVectorizer, improving accuracy by 56%.
+Fine-tuned transformer-based LLMs for domain-specific summarization, reducing analyst review time by 34%
+Cornell Data Strategy Club								   		           Ithaca, NY
+Data Strategy Senior Associate										   September 2024 - Present
+Built web scraping pipelines for business and supplier operations, extracting structured data across distributed web sources.
+Applied LLM models for data summarization, business insights extraction, and partner recommendations across multiple industries.
+App Farm	  											        San Jose, CA
+Co-Founder											       October 2024 - Present
+Built full-stack app generation framework with REST APIs, Docker, AWS pipelines, and automated backend integration  
+Designed cloud-based architecture with dynamic API generation; sold tools like API request translator to startups
+RESEARCH EXPERIENCE
+RAG-Based LLM Platform for Decision Support in AI Ports		   				           Ithaca, NY
+Research Assistant										  	          August 2025-Present
+Engineered Retrieval-Augmented Generation (RAG) pipelines leveraging models and vector-search, enabling natural-language decision support for fragmented maritime terminal records and public data feeds.
+Fine-tuned and deployed PyTorch/TensorFlow LLMs to deliver explainable, citation-backed recommendations for scheduling, equipment balancing, and disruption forecasting, improving operational reliability and sustainability.
+Autism Spectrum Disorder EEG Analysis                                                                                                          	        Fremont, CA
+Student Researcher                                          	          		                               		                 June 2023 - January 2024
+Created signal processing algorithms analyzing EEG data to enhance autism prediction accuracy.
+Isolated key EEG channels (F7, F3, P7, O1, O2, P8, AF4) for model input optimization.
+FAANG Stock Price Prediction Research				                                                                        San Francisco, CA
+Student Researcher                                                                          		          	                            	           January 2022 - January 2024
+Built Python-based time series model to forecast FAANG stock prices via linear regression.
+Published peer-reviewed paper in Curieux Academic Journal (co-authored with John Hopkins PhD Candidate Daniel L.).
+PROJECTS
+BikeSense: Smart Helmet Navigation System                                                                                                                      Palo Alto, CA Developer     		               			                                                                           September 2023 - Present
+Prototyped Bluetooth-enabled smart helmet system for cyclists, integrating iOS mobile application for real-time navigation, safety alerts, and live hazard detection.
+Implemented iOS app (Swift) with REST API integration and real-time hazard detection, delivering a production-ready navigation system with scalable backend services
+LEADERSHIP & AWARDS
+National Center for Women in Technology (NCWIT) Regional Winner (2024): California                                                       	     
+Honored for developing innovative machine learning solutions for urban traffic management.
+Girls Tech Club and AI Club										       Palo Alto, CA
+President												    August 2020 - June 2024
+Led the two clubs, designing and delivering workshops on programming and machine learning, empowering 80+ young women.
+Directed AI Club, developing curricula on machine learning, neural networks, and ethical AI.
+TECHNICAL SKILLS
+Languages: Python, Java, Swift, C++, SQL, JavaScript (React)
+Frameworks & Tools: React, Angular (familiar), REST APIs, Docker, Kubernetes, Terraform, Jenkins, AWS Cloud, Git
+Specialties: Full-Stack Development, API Integration, Cloud Deployment, Agile Development, Machine Learning (Applied in SWE contexts)
+
+
+
+this was app prototyped by app farm sold to start up:
+Title: AI-Powered Server Communication Framework
+
+Overview
+This document outlines a system for enabling seamless, intelligent communication between two or more services using a natural language to structured API translation layer. The goal is to make every traditional API or backend service accessible via natural language, effectively transforming legacy systems into AI-compatible services with minimal modification.
+Vision
+Modern backend systems are siloed by strict input schemas and narrow interfaces. By inserting an AI translation layer, we allow these systems to:
+Accept natural language inputs
+
+
+Translate intent into structured API calls
+
+
+Validate and process or reject based on domain-specific rules
+
+
+This enables human-like communication between machines and unlocks a new way for distributed services to interoperate without requiring hard-coded protocol matching.
+
+Use Cases
+1. Financial Services
+Request: "Transfer $1,000 to John Doe"
+
+
+Translates to: POST /transfer {"amount": 1000, "recipient": "John Doe"}
+
+
+2. Customer Support Routing
+Request: "I forgot my password"
+
+
+Translates to: POST /support/ticket {"category": "auth", "issue": "password reset"}
+
+
+3. IoT Device Management
+Request: "Turn on the lights in Room A"
+
+
+Translates to: PUT /devices/light-A {"status": "on"}
+
+
+4. Order Fulfillment & Logistics
+Request: "Ship 5 laptops to warehouse B"
+
+
+Translates to: POST /orders/ship {"item": "laptop", "quantity": 5, "destination": "warehouse B"}
+
+
+
+Development Phases
+Phase 1: Local Testing Environment
+Develop two FastAPI servers: one for sending NL requests, one for receiving structured API requests
+
+
+Implement prompt-based translation
+
+
+Add strict domain enforcement logic on receiver side
+
+
+Phase 2: Modular Domain Expansion
+Abstract translator to support plug-and-play domain schemas
+
+
+Add ability to dynamically register new endpoints and schema validators
+
+
+Phase 3: Connect to Real APIs
+Use adapters to send structured requests to real services (Stripe, Twilio, Jira, etc.)
+
+
+Add authentication/token handling
+
+
+Phase 4: Multi-Server Orchestration
+Enable multiple AI services to communicate in a chain (e.g., payments -> logistics -> notification)
+
+
+Add observability layer (tracing, logging, retry logic)
+
+
+
+Execution Plan
+Technical Components
+LLM Interface: OpenAI API (or local models via HuggingFace, LM Studio)
+
+
+Service Dispatcher: Converts natural language to API calls
+
+
+Domain Validator: Confirms if a request is actionable by current server
+
+
+Error Handling Layer: Graceful fallback and rejection messaging
+
+
+Schema Registry: Defines valid fields for each domain
+
+
+Testing Infrastructure
+Use mock JSON schemas to simulate external services
+
+
+Build unit tests for:
+
+
+Prompt conversion accuracy
+
+
+Schema validation
+
+
+Error handling logic
+
+
+
+Business Goals
+Primary Objectives
+Reduce friction in system integration across departments
+
+
+Enable non-technical users to interact with systems using natural language
+
+
+Extend life and usability of legacy APIs
+
+
+Secondary Benefits
+Lower development cost by removing need for interface synchronization
+
+
+Enhance customer experience with smart AI intermediaries
+
+
+Introduce flexible, AI-powered orchestration across business units
+
+
+
+Strategy & Go-to-Market Implementation
+Short-Term
+Build internal tooling for company-specific use cases (finance, support, HR)
+
+
+Demonstrate reduction in task latency (e.g., from minutes to seconds per request)
+
+
+Mid-Term
+Open source core framework
+
+
+Offer plug-ins for common SaaS tools
+
+
+Partner with LLM providers to optimize prompts per domain
+
+
+Long-Term
+Create a marketplace for domain-specific AI modules (e.g., "HR Agent", "Compliance Bot")
+
+
+License framework to enterprises as a drop-in integration layer
+
+
+Small Business Strategy (Wedge)
+Focus initial offering on small and mid-sized businesses (SMBs), which are underserved in AI automation
+
+
+Target sectors like e-commerce, services, and local logistics with common API needs (Shopify, QuickBooks, Stripe, Mailchimp)
+
+
+Build value by wrapping legacy tools and allowing natural language tasks like:
+
+
+"Send invoice to Sarah for $1200"
+
+
+"Refund order #3092"
+
+
+"Email all customers inactive for 30+ days"
+
+
+Monetize via SaaS pricing or usage tiers
+
+
+Over time, build a proprietary prompt-to-schema registry specific to SMB workflows — creating a defensible data moat
+
+
+
+Anticipated Issues & Resolutions
+Issue: Misinterpreted NL requests
+Resolution: Use confirmation steps or fallback to clarification prompts ("Did you mean to transfer money?")
+Issue: Unauthorized API access
+Resolution: Implement role-based access control (RBAC) on the AI layer and backend
+Issue: Domain mismatch errors
+Resolution: Provide error feedback to sender with next steps or redirect options
+Issue: Scaling across many domains
+Resolution: Use a schema registry + plugin architecture to modularize new domain logic
+
+Summary
+This framework positions AI as the glue between fragmented systems, enabling scalable, intelligent, and flexible machine-to-machine communication. By investing in narrow AI services that understand natural language and enforce domain boundaries, organizations can significantly increase their operational agility and unlock new cross-system workflows without major refactoring. The small business wedge offers an immediate, high-impact, and underserved path to prove out and scale the vision.
+
+
+
+
+
+MassAGI-SDD 
+
+
+
+
+
+AUTHOR: Sharvari Vartak
+ADVISOR: Mandar Khadilkar
+VERSION 1
+
+
+
+Modern app development is a complex and resource-intensive process, requiring extensive research, planning, coding, testing, and deployment. The traditional approach demands a significant investment of time and expertise, creating barriers for startups and enterprises seeking to innovate quickly. This project introduces an automated pipeline that streamlines the app development lifecycle, from idea generation to deployment. By leveraging AI-driven automation, web crawling, and deployment, the system reduces manual workload while maintaining high-quality standards. This approach enables rapid prototyping, minimizes development costs, and accelerates time-to-market for new applications.
+
+Our system functions as an end-to-end app development assembly line, integrating:
+
+AI-powered idea generation to propose and refine app concepts.
+A web crawler to collect real-world data, ensuring informed decision-making.
+Automated build processing to generate backend logic, APIs, and user interfaces.
+A deployment pipeline to package, launch, and manage applications efficiently.
+By combining AI with human oversight, this system enhances the development process, enabling teams to focus on innovation rather than routine coding and infrastructure management.
+
+
+
+
+
+
+System Architecture:
+Step One: Idea Generation
+
+
+Step 2: Crawler
+
+Step 3: Build Processor
+
+
+
+Step 4: Deploy Processor
+
+Compliance and Cost Consolidation Workflow:
+Goal: Show how regulatory requirements (e.g. PCI DSS, FINRA) are consolidated for efficiency
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+App Farm Model for Scaling:
+Goal: Show how the system can iterate and scale multiple apps (say 100 apps in 2-3 months)
+
+
+Business Model and Market fit:
+Goal: Show where revenue and adoption comes from
+
+Who Benefits?
+Startups
+VCs
+Enterprises
+Compliance Firms
+
+Revenue Streams:
+Startups pay for validated, pre-built app frameworks
+Enterprises use it for internal tool prototyping
+VCs leverage it for quick investment validation
+Compliance firms use it to handle multiple audits at scale
+Roles
+Stage 1: Prompt Writing and Idea Evaluation
+This entire stage can be fully automated using AI, eliminating the need for human intervention.
+
+Stage 2: Crawler Data Collection and Verification
+Data Strategist
+Responsibilities:
+Identify the most relevant websites for the crawler to target.
+Maintain a list of credible data sources.
+Goals: Ensure the crawler collects high-quality, relevant information.
+Data Curator
+Responsibilities:
+Review and verify the quality of data collected by the crawler.
+Remove irrelevant or low-quality data.
+Goals: Provide clean, accurate data for downstream processes.
+
+Stage 3: Building and Testing the Processor
+Logic Builder
+Responsibilities:
+Develop logic to transform crawler output into app components.
+Design systems to handle messy data and create structured outputs.
+Goals: Build a reliable processor that turns raw data into usable app components.
+Code Reviewer
+Responsibilities:
+Review AI-generated code and make necessary modifications.
+Write unit tests to ensure system robustness.
+Goals: Ensure the code is production-ready and follows best practices.
+Pipeline Developer
+Responsibilities:
+Set up and optimize CI/CD pipelines for testing and deployment.
+Ensure the system is scalable and resilient.
+Goals: Streamline testing and deployment to enable faster iterations.
+
+Stage 4: Deployment and Catalog Management
+Deployment Specialist
+Responsibilities:
+Customize deployment pipelines based on the app’s category and requirements.
+Monitor deployments and resolve any issues in real-time.
+Goals: Successfully deploy the app in a way that meets performance and cost requirements.
+Catalog Manager
+Responsibilities:
+Publish the deployed app to a public-access catalog.
+Create metadata, descriptions, and visuals for the app listing.
+Goals: Ensure the app is accessible and appealing to end users.
+What we know we need to try this:
+Required metadata fields (e.g., title, description, category, version).
+Supported formats for visuals and documentation.
+Access control options (public, private, or restricted).
+Integration points with external catalogs (AWS Marketplace, Google Play, etc.).
+LLMS
+
+
+
+
+
+
+
+
+
+
+Main Points of Feedback:
+
+Meeting 1: Rucha
+Restrictions for researching sensitive data
+FastAPI for backend is good
+User feedback to prompts
+Categorize major industries
+Storage after data collection (web crawler)
+
+Meeting 2: Marc
+Works on Fuzz → tried building it through AI but not successful
+See if you can get basic app functions
+Prompt has to be very specific to get good output
+Very ambitious
+
+Meeting 3: Srinivas
+What makes it different from github co-pilot etc.
+Further specify what the user has to do
+
+Meeting 4: Kapil
+Add filters (alpha beta testing)
+Data Collection → web scraping
+Specify web-app/app
+
+Meeting 5: April
+Ethics in terms of healthcare
+LLM prompt has to be engineered well
+
+Meeting 6: Amogh
+Good evaluation → validation and can be done by LLMS
+Figma
+Licensing → code ownership
+Premium services → describe which programs you do/don't want to use
+
+Meeting 7: Murali
+Segment the $260,000 → get more accurate costs for what we are doing and maybe focus niche aspects
+Refine ideas further (Emphasize this in the slide deck)
+Solve world hunger
+Most effective idea?
+
+Yaml fro scaffolding
+
+Meeting 8: Dyson student
+Exciting idea → huge for startups
+Startup founders are almost emotionally attached to ideas so might hesitate to trust AI-generated framework
+Strong case studies showing apps built this way can actually succeed
+Initial batch of founders who scale apps using this system to prove effectiveness
+Even if you give someone a pre-built app, you still have to validate and grow the business which is much harder
+
+Meeting 9: Business professor (AEM):
+Highly scalable
+Like white-label software
+Traditional MVP testing is expensive - consolidating regulatory sots is a strong selling point
+Who’s the actual buyer?
+Startups - many founders want deep customization and might resist pre-built concepts
+Investors/vcs - Could help with de risking and validate faster
+Corporations could be good to spin up internal tools
+Concept is feasible but go-to-market strategy will be very important
+Could just lead to generic and uninspired apps because if 100 apps every few months, how many are actually worth building
+Startups fail because of bad ideas, and while speed helps, it won’t fix bad ideas, lack of customers
+Why wouldn't founders just use other no code platforms to built exactly what they want
+
+Meeting 10: Friend’s dad - Business manager
+Aligns with how larger companies also operate because people have teams to prototype before making real investments
+Regulatory compliance is a niche advantage
+What happens to ideas that don't get picked up
+If for startups, prove that pre-built apps can actually attract investment and customers → could me to one size fits all
+If enterprises, strong B2B opportunity to test internal tools without overcommitting
+Quality control will be a challenge, if you have say 100 apps every few months how do you make sure they are actually good enough to scale.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Template for App Creation with Chat GPT: 
+
+Gave me successful Backend:
+
+Can you give me simple web app ideas
+Can you write the backend using (Node.js/Flask/FastAPI—pick one) to handle API requests?
+
+Works fine for simple code
+Only manual work is replacing API Key
+
+Front end (in progress):
+Input:
+Can you write react/vue/html+js frontend for the web app? Can you create a simple form for user input?
+Can you write the JavaScript code to call the backend and display the ChatGPT response?
+Can you provide a minimal but clean CSS file for styling the UI?
+Can you verify that this frontend structure is correct and efficient?
+
+Code doesn’t seem to have errors, but not running smoothly. Could be mistake on my end in terms of my configurations.
+
+
+Slide 1: Hook & Problem Statement
+Script:
+ *"The average app takes 4 to 7 months to develop. That’s half a year before you even know if your idea will work. In that time, competitors launch, markets shift, and opportunities disappear.
+But what if we could cut that time down to just days? What if you could go from an idea to a fully functional app with minimal manual effort? That’s exactly what this project does—automating the app development process while keeping human oversight where it matters most."*
+
+Slide 2: Project Overview
+Script:
+ *"Traditional app development is slow, expensive, and requires multiple teams handling research, coding, and deployment.
+Our solution is an AI-powered app development pipeline that automates this entire process. It takes an idea and systematically refines it, gathers necessary data, builds the app, and deploys it—all while ensuring quality and reducing development time.
+By leveraging AI, automation, and cloud technologies, this system enables rapid prototyping, lowers costs, and makes innovation accessible to startups and enterprises alike."*
+
+Slide 3: How It Works (Step-by-Step Walkthrough)
+Script:
+ "Let’s break it down into four main steps using a meal-planning app as an example."
+1️⃣ AI-Powered Idea Generation
+ "We start with a structured prompt: ‘Create an AI-powered app that generates meal plans based on user preferences.’ The AI suggests features like grocery store discounts, personalized recipes, and budget tracking. This ensures that we start with a well-defined, structured idea."
+2️⃣ Web Crawler for Data Collection
+ "Now, the system needs data. The crawler automatically gathers:
+Dietary preferences and restrictions from Wikipedia and nutrition databases.
+Real-time grocery prices from store APIs.
+Recipe ideas from open-source databases.
+Reusable code from GitHub.
+"Instead of manually researching, the system pulls real-time, relevant data to ensure the app is built with up-to-date information."
+3️⃣ Automated Build Processor
+ "With the idea and data ready, the system builds the app automatically:
+The backend is generated using FastAPI to retrieve grocery prices and recipes.
+A frontend interface in React.js displays meal plans and grocery lists.
+Test cases are auto-generated to ensure stability.
+"This eliminates most of the manual coding and testing work."
+4️⃣ Deployment & Cataloging
+ "Once the app is built and tested, it’s deployed to a cloud platform like AWS or Google Cloud using Docker for scalability. The app is then listed in a catalog with descriptions and metadata, making it easy to access."
+
+Slide 4: Why It Matters & Call to Action
+Script:
+ "This system changes the way we build apps. It:
+ ✅ Cuts development time from months to days.
+ ✅ Reduces costs by automating repetitive tasks.
+ ✅ Ensures quality by integrating real-world data.
+ ✅ Allows teams to focus on innovation instead of infrastructure.
+We’re looking for partners, developers, and industry collaborators to refine and scale this system. If you’re interested in accelerating the future of app development, let’s connect."*
+
+This script keeps your presentation engaging, clear, and structured for maximum impact. Let me know if you want any refinements! 🚀
+
+
+
+
+
+
+
+link to my faang research paper:
+
+https://docs.google.com/document/d/1482cdxOY5fRzQVQ4F-eY5DNG5FoglWU_lPtb6IoTyuQ/edit?tab=t.0
+
+Predicting Close Prices of FAANG Companies with Multiple Linear Regression By Sharvari  Vartak
+
+Abstract
+This paper explores a predictive model of the prices of FAANG stocks—Facebook, Apple, Amazon, Netflix, and Google using multiple linear regression. The date, consumer price index (CPI), Standard & Poor's 500 Index (S&P 500), National Association of Securities Dealers Automated Quotations (NASDAQ), and producer price index (PPI) were considered predictors of the closing stock price. The resulting coefficients were reasoned using economic trends. The model reveals how date and NASDAQ were large indicators of the closing value. Percent errors for the model's prediction were calculated to demonstrate the model’s accuracy, along with improvements that can be implemented in future models. Furthermore, the paper highlights how the model is applicable to other scenarios as it was built off of common economic variables. These results can help provide insight on future company trends to investors.
+
+Introduction
+As companies and the economy grow, the relationship between many economic indicators and stock prices becomes increasingly complex. The FAANG stocks,which include Facebook (now Meta), Amazon, Apple, Netflix, and Google (now Alphabet) represent some of the most prominent companies in the technology and media sectors. Each company within the FAANG group possesses unique characteristics that contribute to its standing in the stock market. Facebook, a global social media giant, has revolutionized communication by connecting billions of people around the world. It went public in 2012 and currently has a market capitalization of 747.68 billion USD. Amazon, an e-commerce powerhouse, has transformed the online shopping experiences. This company became publicly traded in 1997 and has a market cap of 1.33 trillion USD. Apple has dominated the technology industry through hardware and software innovation. Apple went public in 1980 and has the highest market cap of 3.00 trillion USD. Netflix has transformed the entertainment industry by offering on-demand content consumption after going public in 2002 and with a current market cap of 195.55 billion USD. Lastly, Google exists as a notable search engine which has shaped the way people access information. This company went public in 2004 and has a market cap of 1.53 trillion USD.
+This research explores the impact of economic variables on the stock prices of FAANG companies through multiple linear regressions to demonstrate the dynamics that influence the closing value of these stocks on the last trading day of the month. For the predictive model, several economic variables that impact stock market movements were chosen. These variables include Consumer Price Index (CPI), interest rates, stock indices such as NASDAQ, S&P 500, and the Producer Price Index (PPI). Each of these variables carries valuable information regarding the overall state of the economy, investor sentiment, and market conditions. By incorporating these variables into predictions, the interplay between the economic landscape and these companies’ stock performance can be captured.
+
+By analyzing the coefficients and intercept derived from the regression model, we gain insights into the relative importance and direction of influence of each economic variable. Furthermore, the model provides a framework for predicting future stock prices, allowing investors to make informed decisions based on anticipated trends. This information empowers market participants to adjust their investment strategies and gain a deeper understanding of the factors driving stock price movements.
+
+Methodology
+A multiple linear regression model was used to capture the potential linear relationships between the independent variables (i.e., Date, CPI) and the dependent variable (stock price). This approach allows us to explore the combined impact of multiple variables on stock price movements.
+
+The equation for this linear regression is as follows:
+Close Price = Date * xdate + CPI * xCPI + S&P 500 * xS&P500 + NASDAQ * xNASDAQ + PPI * xPPI
+
+CPI measures changes in the average prices for goods and services over time. It serves as a proxy for inflation and helps to gauge the purchasing power of consumers. Additionally, stock indices such as NASDAQ and S&P 500 serve as indicators of market performance. Movements in these indices can influence individual stock prices, including these companies. The Producer Price Index (PPI) tracks changes in prices encountered by producers. It offers insights into input costs, production levels, and overall industry performance, which can affect stock values. By considering these economic variables, a relationship between such indicators and stock prices can be found. .
+The ‘Close’ values of FAANG stocks serve as markers to evaluate market performance. By investigating the relationship between economic variables and the close values of the FAANG stocks, this research aims to provide valuable insights for investors, analysts, and market participants. By using monthly data, the model can more accurately predict long term trends.
+In order to test the model’s accuracy, the values of economic variables for the desired range were used to predict its corresponding close stock price. The values for such variables were multiplied by their corresponding coefficients that the multiple linear regression model output.
+For FAANG companies, the model was trained on monthly data from January of 2005 to December of 2020. Facebook was trained from May 2012, the year it went public. The model was used to predict monthly prices for 2021 and 2022. Splits and dividends were accounted for by scaling the prices before and after such changes. All economic variables were scaled between 0 and 1, so that each factor was weighed equally. 
+
+Variable
+Least (0) 
+Greatest (1)
+Date
+2005
+2020.92
+CPI
+190.7
+260.47
+S&P 500
+29.33
+70.06
+NASDAQ
+14
+136.3
+PPI
+156
+204.9
+
+The data for this model was taken from Kaggle databases.
+
+Results
+The multiple linear regression yielded the following coefficients to model FAANG companies' close prices.
+
+
+
+Date
+CPI
+S&P500
+NASDAQ
+PPI
+Intercept
+Facebook
+1.58
+-0.233
+-0.0951
+0.140
+0.112
+-0.652
+Apple
+0.245
+-0.00665
+-0.0932
+0.661
+0.0485
+-0.0311
+Amazon
+0.680
+-0.279
+-0.139
+0.668
+-0.0711
+-0.00877
+Netflix
+1.03
+-0.516
+-0.127
+0.705
+-0.108
+-0.0173
+Google
+1.00
+-0.603
+-0.0241
+0.594
+-0.0109
+0.0185
+
+*rounded at 3 significant figures
+
+The percent errors for 2021 and 2022 based on the models prediction on FAANG companies are listed below.
+
+Percent Error of Predicted Close vs Actual Close
+
+
+Facebook
+Apple
+Amazon
+Netflix
+Google
+Jan 2021
+28.18%
+11.97%
+-3.09%
+33.75%
+-22.56%
+Feb 2021
+30.48%
+8.57%
+-5.98%
+24.74%
+-24.43%
+Mar 2021
+41.22%
+1.64%
+1.59%
+28.15%
+-36.96%
+Apr 2021
+28.95%
+2.78%
+-4.07%
+23.54%
+-29.37%
+May 2021
+22.56%
+-5.56%
+5.80%
+25.09%
+-25.98%
+Jun 2021
+22.62%
+2.65%
+0.33%
+18.84%
+-25.81%
+Jul 2021
+14.20%
+7.82%
+4.73%
+13.61%
+-22.56%
+Aug 2021
+1.29%
+10.58%
+1.99%
+7.93%
+-16.45%
+Sept 2021
+11.88%
+2.88%
+7.17%
+13.31%
+-25.74%
+Oct 2021
+11.71%
+6.25%
+6.74%
+19.53%
+-20.70%
+Nov 2021
+6.70%
+18.89%
+1.34%
+15.90%
+-13.66%
+Dec 2021
+7.80%
+29.94%
+4.35%
+5.88%
+-13.61%
+Jan 2021
+13.90%
+24.20%
+15.72%
+8.38%
+-10.40%
+Feb 2021
+13.54%
+19.35%
+11.52%
+5.64%
+-0.28%
+Mar 2021
+1.54%
+26.60%
+5.81%
+8.62%
+0.87%
+Apr 2021
+-6.31%
+10.26%
+31.31%
+13.77%
+14.28%
+May 2021
+-6.38%
+3.23%
+33.18%
+16.59%
+13.32%
+Jun 2021
+-11.33%
+-4.52%
+40.05%
+12.22%
+18.55%
+Jul 2021
+-14.07%
+12.04%
+26.84%
+15.09%
+25.09%
+Aug 2021
+-20.89%
+6.46%
+32.05%
+8.39%
+31.55%
+Sept 2021
+-6.65%
+-7.47%
+40.75%
+3.33%
+19.34%
+Oct 2021
+-1.50%
+3.09%
+52.07%
+-9.58%
+32.39%
+Nov 2021
+-4.57%
+2.87%
+47.90%
+-5.92%
+27.69%
+Dec 2021
+-7.35%
+-11.04%
+54.30%
+2.35%
+27.62%
+
+
+Positive errors indicate predicted values were higher than actual values, while negative errors indicate predicted values were less than actual closing values. For Meta, the model overestimates the closing value in the beginning of the prediction time window, but this gradually decreases to be around or slightly underestimating. For Facebook, the percent error with the smallest magnitude is 1.29% and the greatest is 28.18%. For Apple, there is no clear pattern within the percent errors with the lowest magnitude being 1.64% and the highest being 26.6%. For Amazon, the model consistently overestimates the closing prices with the smallest magnitude being 0.33% and the largest being 54.30. The percent errors grow overtime, suggesting compounding errors and a dip in growth by Amazon. For Netflix, the model appears to consistently overestimate the closing price with the smallest percent error being 2.35% and the largest being 33.75%. For Google, the model appears to consistently underestimate the closing value with the lowest magnitude being 0.28% and the largest being 36.96%.
+
+Facebook
+Multiple linear regression model for close price of Facebook from May 2012 to December 2020. Dates are represented through decimals (eg. 2020.92 corresponds to December 2020). In this regression, 95% of the variation in close price can be explained with our explanatory variables.
+
+
+
+
+
+Apple
+
+Multiple linear regression model for close price of Apple from January 2005 to December 2020. Dates are represented through decimals (eg. 2020.92 corresponds to December 2020). In this regression, 94% of the variation in close price can be explained with our explanatory variables.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Amazon
+
+Multiple linear regression model for close price of Amazon from January 2005 to December 2020. Dates are represented through decimals (eg. 2020.92 corresponds to December 2020). In this regression, 91% of the variation in close price can be explained with our explanatory variables.
+
+
+
+
+
+
+
+
+
+Netflix
+Multiple linear regression model for close price of Amazon from January 2005 to December 2020. Dates are represented through decimals (eg. 2020.92 corresponds to December 2020). In this regression, 87% of the variation in close price can be explained with our explanatory variables.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Google
+
+Multiple linear regression model for close price of Google from January 2005 to December 2020. Dates are represented through decimals (eg. 2020.92 corresponds to December 2020). In this regression, 92% of the variation in close price can be explained with our explanatory variables.
+
+Discussion
+When analyzing the coefficients for the economic variables in the multiple linear regression models for predicting Facebook, Apple, Amazon, Netflix, and Google stocks, several general trends emerge:
+Firstly, the coefficient for the Date variable is positive for all five companies, indicating that stock prices tend to increase over time as the companies expand. This suggests a general upward trend in the stock prices of these companies and expansion of these tech-centered businesses.
+Secondly, the coefficients for CPI consistently show a negative relationship with the predicted stock prices across the companies. This implies that as the CPI increases, indicating higher inflation, the predicted stock price tends to decrease. Inflation can potentially affect consumer spending and overall economic conditions, which may impact stock prices negatively.
+Additionally, the coefficients for the S&P 500 index exhibit negative relationships with the predicted stock prices. This stock index is an indicator of the overall economic conditions. However, the small magnitudes of these coefficients indicate the possibility of confounding with other economic variables, particularly the NASDAQ index, which follow a similar pattern.
+The coefficients for the NASDAQ index consistently show large positive relationships with the predicted stock prices across all companies. Because these companies and NASDAQ are both technology-oriented, general growth in this industry will be reflected in both indices. This reflects the influence of broader industry trends and investor sentiment in the technology sector.
+Regarding the PPI variable, the coefficients show mixed results. While some coefficients suggest a negative relationship with the predicted stock prices, others indicate positive or negligible effects. This suggests that the impact of PPI on stock prices may be more nuanced and dependent on other factors specific to each company. There may also be confounding between PPI and CPI as the two trend similarly.
+Throughout all five companies, the date and NASDAQ variables had the largest coefficients. The date suggests that all of these companies are growing over time, while NASDAQ represents the technology industry’s overall performance, making it a large contributor to this regression. The one exception to this was Netflix, which also had a high magnitude CPI coefficient, indicating that inflation creates a notable effect on its stock price.
+In summary, the analysis of the coefficients reveals that the Date variable consistently exhibits a positive relationship with stock prices across all companies. The CPI variable generally shows a negative relationship, reflecting the impact of inflation. The S&P 500 coefficients indicate a potential negative relationship, albeit with small magnitudes. The NASDAQ index consistently demonstrates a positive impact on stock prices, indicating the influence of technology industry trends. The impact of the PPI variable appears to be more varied and less pronounced.
+This linear regression model has several strengths. Firstly, the model allows for the simultaneous analysis of multiple variables, providing a comprehensive understanding of the factors that may influence Apple stock prices. By incorporating relevant economic indicators such as GDP, CPI, S&P500, NASDAQ, and PPI, the study ensures its real-world applicability, as these variables are influential in economic analyses. Moreover, the interpretability of the coefficients obtained from the regression model is valuable as it can help people choose when and how much to invest depending on the current economic factors.
+ This study faces certain limitations. Omitted variables present potential biases and impact the model's predictive power. Additionally, data limitations, such as the monthly frequency each variable was measured could affect the model’s accuracy and generalizability. Violations of model assumptions, such as normality and linearity, should also be considered, as these can affect the validity of the regression results. To further refine the model, various other economic variables could also be used. For example, incorporating release dates for companies’ products could provide valuable insight on when certain fluctuations are to occur. Additionally, world events, such as the pandemic, that could affect the economy at large should be considered. 
+
+
+Conclusion
+This research project aimed to predict FAANG (Facebook, Apple, Amazon, Netflix, Google) stocks using multiple linear regression. The study explored the impact of economic variables on stock prices and their potential applicability to other domains. The results revealed that the NASDAQ index had a large positive correlation with the predicted stock prices of FAANG companies. On the other hand, variables like CPI and S&P 500 showed negative coefficients, indicating an inverse relationship. We also see possible confounding between similar variables like CPI and PPI. The findings align with economic reasoning and provide insights into the dynamics of stock market prediction. 
+This model developed for FAANG stocks can be applied to other similar financial tasks. Because many stocks exhibit patterns similar to these five, common economic variables were used, and the companies all exist as a part of the technology-industry, this predictive model can be expanded towards other companies in the same industry. By using these predictions, investors can choose when an optimal time to invest in a certain technology-focused company is.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Works Cited
+“Yahoo Finance - Stock Market Live, Quotes, Business & Finance News.” Yahoo! Finance, finance.yahoo.com/. Accessed 7 July 2023.
+“Your Machine Learning and Data Science Community.” Kaggle, www.kaggle.com/. Accessed 7 July 2023. 
+
+
+
