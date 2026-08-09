@@ -60,51 +60,26 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     
-    // Form submission handling
+    // Set current year in footer
+    const yearEl = document.getElementById('year');
+    if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+    }
+
+    // Form submission: open the user's email client with a pre-filled message
     const contactForm = document.getElementById('contactForm');
     if (contactForm) {
         contactForm.addEventListener('submit', function(e) {
             e.preventDefault();
-            
-            // Get form values
+
             const name = document.getElementById('name').value;
             const email = document.getElementById('email').value;
             const subject = document.getElementById('subject').value;
             const message = document.getElementById('message').value;
-            
-            // Here you would typically send the form data to a server
-            // For now, we'll just log it and show a success message
-            console.log('Form submitted:', { name, email, subject, message });
-            
-            // Show success message
-            const formGroups = document.querySelectorAll('.form-group');
-            formGroups.forEach(group => {
-                group.style.display = 'none';
-            });
-            
-            const submitBtn = contactForm.querySelector('button[type="submit"]');
-            submitBtn.style.display = 'none';
-            
-            const successMessage = document.createElement('div');
-            successMessage.className = 'success-message';
-            successMessage.innerHTML = `
-                <i class="fas fa-check-circle"></i>
-                <h3>Message Sent!</h3>
-                <p>Thank you for reaching out, ${name}. I'll get back to you soon!</p>
-                <button class="btn btn-primary" id="resetForm">Send Another Message</button>
-            `;
-            
-            contactForm.appendChild(successMessage);
-            
-            // Add reset functionality
-            document.getElementById('resetForm').addEventListener('click', function() {
-                contactForm.reset();
-                successMessage.remove();
-                formGroups.forEach(group => {
-                    group.style.display = 'block';
-                });
-                submitBtn.style.display = 'block';
-            });
+
+            const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+            const mailto = `mailto:sharvariv1@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.location.href = mailto;
         });
     }
     
@@ -135,27 +110,4 @@ document.addEventListener('DOMContentLoaded', function() {
     window.addEventListener('scroll', animateOnScroll);
     // Run once on page load
     animateOnScroll();
-    
-    // Typing effect for hero section
-    const typingEffect = function() {
-        const text = "Building innovative solutions at the intersection of AI, data science, and software engineering.";
-        const typingElement = document.querySelector('.hero-content p');
-        
-        if (typingElement) {
-            typingElement.textContent = '';
-            
-            let i = 0;
-            const typing = setInterval(() => {
-                if (i < text.length) {
-                    typingElement.textContent += text.charAt(i);
-                    i++;
-                } else {
-                    clearInterval(typing);
-                }
-            }, 50);
-        }
-    };
-    
-    // Run typing effect on page load
-    setTimeout(typingEffect, 1000);
 });

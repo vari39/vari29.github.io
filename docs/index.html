@@ -3,7 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sharvari Vartak | Personal Portfolio</title>
+    <title>Sharvari Vartak | Computer Science @ Cornell</title>
+    <meta name="description" content="Sharvari Vartak — Computer Science student at Cornell University, SWE Intern at Google Gemini, and AI/ML researcher building applied AI, RAG, and full-stack systems.">
+    <meta name="author" content="Sharvari Vartak">
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sharvari Vartak | Computer Science @ Cornell">
+    <meta property="og:description" content="CS student at Cornell, SWE Intern at Google Gemini, and AI/ML researcher building applied AI, RAG, and full-stack systems.">
+    <meta property="og:image" content="images/headshot.jpeg">
+
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,6 +35,7 @@
                     <li><a href="#experience">Experience</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#research">Research</a></li>
+                    <li><a href="#leadership">Leadership</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
@@ -37,16 +47,17 @@
     <section id="home" class="hero">
         <div class="container">
             <div class="hero-content">
+                <p class="hero-greeting">Hi, I'm</p>
                 <h1>Sharvari Vartak</h1>
-                <h2>Computer Science Student & AI Enthusiast</h2>
-                <p>Building innovative solutions at the intersection of AI, data science, and software engineering.</p>
+                <h2>Computer Science @ Cornell &bull; SWE Intern @ Google Gemini</h2>
+                <p class="hero-tagline">Building innovative solutions at the intersection of AI, data science, and software engineering.</p>
                 <div class="hero-buttons">
                     <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
                 </div>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/sharvari-vartak-828406219/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                                                            <a href="mailto:sv526@cornell.edu"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/sharvari-vartak-828406219/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:sharvariv1@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
         </div>
@@ -64,36 +75,82 @@
                     <img src="images/headshot.jpeg" alt="Sharvari Vartak" class="profile-image">
                 </div>
                 <div class="about-text">
-                    <p>I'm a Computer Science student at Cornell University with a passion for artificial intelligence, data science, and software engineering. My academic journey is focused on leveraging technology to solve real-world problems and create innovative solutions.</p>
-                    <p>With experience in machine learning, full-stack development, and research, I'm constantly seeking opportunities to expand my knowledge and skills in the tech industry.</p>
+                    <p>I'm a Computer Science student at Cornell University (minoring in Artificial Intelligence and Data Science) with a passion for building intelligent, real-world systems. I'm currently a Software Engineering Intern on the Google Gemini Developer AI team, where I work on AI-powered developer tooling.</p>
+                    <p>My experience spans applied machine learning, large language models and RAG pipelines, full-stack development, and cloud infrastructure — from deploying production data pipelines at Resilinc to co-founding an app-generation platform and conducting LLM research at Cornell. I love turning ambitious ideas into shipped, measurable results.</p>
+
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <span class="highlight-number">64%</span>
+                            <span class="highlight-label">Debugging tokens saved at Google</span>
+                        </div>
+                        <div class="highlight">
+                            <span class="highlight-number">56%</span>
+                            <span class="highlight-label">Accuracy gain on event classification</span>
+                        </div>
+                        <div class="highlight">
+                            <span class="highlight-number">'27</span>
+                            <span class="highlight-label">Expected graduation</span>
+                        </div>
+                    </div>
+
                     <div class="skills">
                         <h3>Technical Skills</h3>
-                        <div class="skill-tags">
-                            <span>Python</span>
-                            <span>Java</span>
-                            <span>Swift</span>
-                            <span>C++</span>
-                            <span>SQL</span>
-                            <span>JavaScript (React)</span>
-                            <span>Machine Learning</span>
-                            <span>Deep Learning</span>
-                            <span>Natural Language Processing</span>
-                            <span>Data Analysis</span>
-                            <span>TensorFlow</span>
-                            <span>PyTorch</span>
-                            <span>Scikit-learn</span>
-                            <span>Full-Stack Development</span>
-                            <span>API Integration</span>
-                            <span>Cloud Deployment</span>
-                            <span>Docker</span>
-                            <span>Kubernetes</span>
-                            <span>AWS</span>
-                            <span>Git</span>
-                            <span>Agile Development</span>
-                            <span>REST APIs</span>
-                            <span>CI/CD</span>
-                            <span>Terraform</span>
-                            <span>Jenkins</span>
+                        <div class="skill-groups">
+                            <div class="skill-group">
+                                <h4>Languages</h4>
+                                <div class="skill-tags">
+                                    <span>Java</span>
+                                    <span>Python</span>
+                                    <span>SQL</span>
+                                    <span>JavaScript</span>
+                                    <span>Swift</span>
+                                </div>
+                            </div>
+                            <div class="skill-group">
+                                <h4>Frameworks &amp; ML</h4>
+                                <div class="skill-tags">
+                                    <span>React</span>
+                                    <span>FastAPI</span>
+                                    <span>PyTorch</span>
+                                    <span>TensorFlow</span>
+                                    <span>scikit-learn</span>
+                                    <span>LangChain</span>
+                                    <span>LangGraph</span>
+                                </div>
+                            </div>
+                            <div class="skill-group">
+                                <h4>Databases</h4>
+                                <div class="skill-tags">
+                                    <span>PostgreSQL</span>
+                                    <span>MongoDB</span>
+                                    <span>ChromaDB</span>
+                                </div>
+                            </div>
+                            <div class="skill-group">
+                                <h4>Developer Tools</h4>
+                                <div class="skill-tags">
+                                    <span>AWS</span>
+                                    <span>Git</span>
+                                    <span>Docker</span>
+                                    <span>Kubernetes</span>
+                                    <span>Terraform</span>
+                                    <span>GitHub Actions</span>
+                                    <span>Jira</span>
+                                    <span>Postman</span>
+                                    <span>Linux</span>
+                                </div>
+                            </div>
+                            <div class="skill-group">
+                                <h4>Libraries</h4>
+                                <div class="skill-tags">
+                                    <span>pandas</span>
+                                    <span>NumPy</span>
+                                    <span>Matplotlib</span>
+                                    <span>Pydantic</span>
+                                    <span>Transformers</span>
+                                    <span>pytest</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -114,13 +171,13 @@
                 </div>
                 <div class="education-content">
                     <h3>Cornell University</h3>
-                    <p class="degree">Bachelor of Science in Computer Science</p>
-                    <p class="minor">Minor in Artificial Intelligence and Data Science</p>
-                    <p class="date">Anticipated graduation in Spring 2027</p>
+                    <p class="degree">B.S. in Computer Science</p>
+                    <p class="minor">Minors in Artificial Intelligence and Data Science</p>
+                    <p class="date">Expected May 2027</p>
                     <p class="location">Ithaca, NY</p>
                     <div class="coursework">
                         <h4>Relevant Coursework:</h4>
-                        <p>Software Engineering, Data Structures and Algorithms, Discrete Math, Information Science, Linear Algebra, Machine Learning, Algorithms, Computational Genetics</p>
+                        <p>Data Structures, Algorithms, Computer Systems, Systems Programming, Artificial Intelligence, Machine Learning, Data Science, Probability, Linear Algebra, Discrete Math</p>
                     </div>
                 </div>
             </div>
@@ -135,64 +192,92 @@
                 <div class="underline"></div>
             </div>
             <div class="timeline">
+                <!-- Google -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Software Engineering Intern, Gemini &mdash; Developer AI</h3>
+                        <h4>Google</h4>
+                        <p class="timeline-date">May 2026 &ndash; Present</p>
+                        <p class="timeline-location">Sunnyvale, CA</p>
+                        <ul>
+                            <li>Designed and built a smart summarization system for an AI-powered debugging assistant, reducing debugging token usage by 64% while preserving task-relevant context.</li>
+                            <li>Contributing to productionization of the assistant across Google-scale developer workflows, including large codebases, automated testing, code review, and AI developer tooling.</li>
+                            <li>Developing trajectory-based agent improvements that leverage prior coding/debugging history to improve AI performance on complex software engineering tasks.</li>
+                        </ul>
+                    </div>
+                </div>
+
                 <!-- Resilinc -->
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <h3>Artificial Intelligence and Data Science Summer Intern</h3>
+                        <h3>Artificial Intelligence &amp; Data Science Summer Intern</h3>
                         <h4>Resilinc</h4>
-                        <p class="timeline-date">May 2025 – August 2025</p>
+                        <p class="timeline-date">May 2025 &ndash; August 2025</p>
                         <p class="timeline-location">Fremont, CA</p>
                         <ul>
-                            <li>Designed and deployed production-grade Python pipelines integrating real-time supply chain disruption data from global news sources into scalable AWS cloud infrastructure</li>
-                            <li>Developed event type classification model with Scikit-learn and TfidfVectorizer, improving accuracy by 56%</li>
-                            <li>Fine-tuned transformer-based LLMs for domain-specific summarization, reducing analyst review time by 34%</li>
+                            <li>Built and deployed Python data pipelines on AWS to ingest real-time global news signals and classify supply-chain disruptions for enterprise customers including NVIDIA and IBM.</li>
+                            <li>Developed a scikit-learn and TfidfVectorizer event classification model, improving event-type prediction accuracy by 56%.</li>
+                            <li>Fine-tuned transformer-based LLM summarization workflows for supply-chain alerts, reducing analyst review time by 34%.</li>
                         </ul>
                     </div>
                 </div>
-                
-                <!-- YouDoAI -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Machine Learning Intern</h3>
-                        <h4>YouDoAI</h4>
-                        <p class="timeline-date">January 2023 - April 2023</p>
-                        <p class="timeline-location">Remote</p>
-                        <ul>
-                            <li>Developed ML model trained on license plates to help traffic management systems</li>
-                            <li>Implemented computer vision algorithms for real-time license plate recognition</li>
-                            <li>Contributed to optimizing traffic flow in urban environments through AI-driven solutions</li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <!-- Cornell Data Strategy Club -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Data Strategy Senior Associate</h3>
-                        <h4>Cornell Data Strategy Club</h4>
-                        <p class="timeline-date">September 2024 - Present</p>
-                        <p class="timeline-location">Ithaca, NY</p>
-                        <ul>
-                            <li>Built web scraping pipelines for business and supplier operations, extracting structured data across distributed web sources</li>
-                            <li>Applied LLM models for data summarization, business insights extraction, and partner recommendations across multiple industries</li>
-                        </ul>
-                    </div>
-                </div>
-                
+
                 <!-- App Farm -->
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <h3>Co-Founder</h3>
                         <h4>App Farm</h4>
-                        <p class="timeline-date">October 2024 - Present</p>
+                        <p class="timeline-date">October 2024 &ndash; Present</p>
                         <p class="timeline-location">San Jose, CA</p>
                         <ul>
-                            <li>Built full-stack app generation framework with REST APIs, Docker, AWS pipelines, and automated backend integration</li>
-                            <li>Designed cloud-based architecture with dynamic API generation; sold tools like API request translator to startups</li>
+                            <li>Co-founded a full-stack app-generation platform using REST APIs, Docker, CI/CD, and dynamic API scaffolding to reduce estimated prototype development costs by ~$200K per app.</li>
+                            <li>Designed the backend architecture for configurable API generation and delivered paid tools, including an API request translator, to startup customers.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Cornell Data Strategy -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Vice President of Strategy</h3>
+                        <h4>Cornell Data Strategy Club</h4>
+                        <p class="timeline-date">September 2024 &ndash; Present</p>
+                        <p class="timeline-location">Ithaca, NY</p>
+                        <ul>
+                            <li>Built web-scraping and data-extraction pipelines for enterprise clients, including billion-dollar companies, applying LLM workflows to business intelligence and partner analysis.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- ML Teaching Assistant -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Machine Learning Teaching Assistant</h3>
+                        <h4>Cornell University</h4>
+                        <p class="timeline-date">January 2026 &ndash; Present</p>
+                        <p class="timeline-location">Ithaca, NY</p>
+                        <ul>
+                            <li>Held office hours and guided students through machine learning theory, debugging, and Python-based assignments.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- YouDoAI -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Machine Learning Intern</h3>
+                        <h4>YouDoAI</h4>
+                        <p class="timeline-date">January 2023 &ndash; April 2023</p>
+                        <p class="timeline-location">Remote</p>
+                        <ul>
+                            <li>Developed a license-plate recognition ML model to support traffic management systems.</li>
+                            <li>Implemented computer vision algorithms for real-time license plate detection, contributing to AI-driven urban traffic optimization.</li>
                         </ul>
                     </div>
                 </div>
@@ -214,13 +299,14 @@
                         <i class="fas fa-robot"></i>
                     </div>
                     <div class="research-content">
-                        <h3>RAG-Based LLM Platform for Decision Support in AI Ports</h3>
-                        <p class="position">Research Assistant</p>
-                        <p class="date">August 2025-Present</p>
+                        <h3>RAG-Based Decision Support for Port Operations</h3>
+                        <p class="position">Undergraduate Research Assistant &bull; Cornell University</p>
+                        <p class="date">August 2025 &ndash; Present</p>
                         <p class="location">Ithaca, NY</p>
                         <ul>
-                            <li>Engineered Retrieval-Augmented Generation (RAG) pipelines leveraging models and vector-search, enabling natural-language decision support for fragmented maritime terminal records and public data feeds</li>
-                            <li>Fine-tuned and deployed PyTorch/TensorFlow LLMs to deliver explainable, citation-backed recommendations for scheduling, equipment balancing, and disruption forecasting, improving operational reliability and sustainability</li>
+                            <li>Built RAG pipelines with vector search and PyTorch/TensorFlow to retrieve maritime terminal records and public data feeds for natural-language decision support.</li>
+                            <li>Implemented citation-backed LLM response generation for scheduling, equipment balancing, and disruption forecasting.</li>
+                            <li>Co-authored a research manuscript on RAG-based decision support for port operations.</li>
                         </ul>
                     </div>
                 </div>
@@ -233,11 +319,11 @@
                     <div class="research-content">
                         <h3>Autism Spectrum Disorder EEG Analysis</h3>
                         <p class="position">Student Researcher</p>
-                        <p class="date">June 2023 - January 2024</p>
+                        <p class="date">June 2023 &ndash; January 2024</p>
                         <p class="location">Fremont, CA</p>
                         <ul>
-                            <li>Created signal processing algorithms analyzing EEG data to enhance autism prediction accuracy</li>
-                            <li>Isolated key EEG channels (F7, F3, P7, O1, O2, P8, AF4) for model input optimization</li>
+                            <li>Created signal-processing algorithms analyzing EEG data to enhance autism prediction accuracy.</li>
+                            <li>Isolated key EEG channels (F7, F3, P7, O1, O2, P8, AF4) for model input optimization.</li>
                         </ul>
                     </div>
                 </div>
@@ -250,16 +336,16 @@
                     <div class="research-content">
                         <h3>FAANG Stock Price Prediction Research</h3>
                         <p class="position">Student Researcher</p>
-                        <p class="date">January 2022 - January 2024</p>
+                        <p class="date">January 2022 &ndash; January 2024</p>
                         <p class="location">San Francisco, CA</p>
                         <ul>
-                            <li>Built Python-based time series model to forecast FAANG stock prices via linear regression</li>
-                            <li>Published peer-reviewed paper in Curieux Academic Journal (co-authored with John Hopkins PhD Candidate Daniel L.)</li>
+                            <li>Built a Python-based time-series model to forecast FAANG stock prices via linear regression.</li>
+                            <li>Published a peer-reviewed paper in Curieux Academic Journal (co-authored with Johns Hopkins PhD candidate Daniel L.).</li>
                         </ul>
-                        <a href="https://docs.google.com/document/d/1482cdxOY5fRzQVQ4F-eY5DNG5FoglWU_lPtb6IoTyuQ/edit?tab=t.0" class="research-link" target="_blank">View Research Paper</a>
+                        <a href="https://docs.google.com/document/d/1482cdxOY5fRzQVQ4F-eY5DNG5FoglWU_lPtb6IoTyuQ/edit?tab=t.0" class="research-link" target="_blank" rel="noopener">View Research Paper <i class="fas fa-arrow-up-right-from-square"></i></a>
                     </div>
                 </div>
-                
+
                 <!-- Research Science Institute -->
                 <div class="research-item">
                     <div class="research-icon">
@@ -267,14 +353,14 @@
                     </div>
                     <div class="research-content">
                         <h3>Research Science Institute</h3>
-                        <p class="position">Participant & Instructor</p>
-                        <p class="date">2022 - 2023</p>
+                        <p class="position">Participant &amp; Instructor</p>
+                        <p class="date">2022 &ndash; 2023</p>
                         <p class="location">Palo Alto, CA</p>
                         <ul>
-                            <li>Created lessons for different research opportunities and provided guidance on conducting research</li>
-                            <li>Participated in the annual research science institute competition</li>
-                            <li>Developed proposals to help maximize space utilization in sporting stadiums</li>
-                            <li>Mentored younger students in research methodologies and scientific writing</li>
+                            <li>Created lessons for research opportunities and provided guidance on conducting research.</li>
+                            <li>Participated in the annual Research Science Institute competition.</li>
+                            <li>Developed proposals to maximize space utilization in sporting stadiums.</li>
+                            <li>Mentored younger students in research methodologies and scientific writing.</li>
                         </ul>
                     </div>
                 </div>
@@ -290,46 +376,24 @@
                 <div class="underline"></div>
             </div>
             <div class="projects-grid">
-                <!-- Ethics and AI Book -->
+                <!-- App Farm -->
                 <div class="project-card">
                     <div class="project-image">
                         <div class="image-placeholder">
-                            <i class="fas fa-book"></i>
+                            <i class="fas fa-mobile-alt"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>Ethics and Artificial Intelligence</h3>
-                        <p class="project-date">2023</p>
-                        <p class="project-location">Published on Amazon</p>
-                        <p class="project-description">Wrote a book about implementing systems to reduce bias in artificial intelligence. Covered several solutions to ethical issues in AI development and deployment.</p>
+                        <h3>App Farm &mdash; Automated App-Generation Platform</h3>
+                        <p class="project-description">Full-stack app-generation platform that streamlines the development lifecycle from idea to deployment using AI-driven automation, dynamic API scaffolding, and CI/CD — reducing estimated prototype costs by ~$200K per app.</p>
                         <div class="project-tech">
-                            <span>AI Ethics</span>
-                            <span>Bias Mitigation</span>
-                            <span>Responsible AI</span>
-                            <span>Technical Writing</span>
-                        </div>
-                                            </div>
-                </div>
-                
-                <!-- BikeSense Project -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="image-placeholder">
-                            <i class="fas fa-bicycle"></i>
+                            <span>Python</span>
+                            <span>REST APIs</span>
+                            <span>Docker</span>
+                            <span>CI/CD</span>
+                            <span>AWS</span>
                         </div>
                     </div>
-                    <div class="project-content">
-                        <h3>BikeSense: Smart Helmet Navigation System</h3>
-                        <p class="project-date">September 2023 - Present</p>
-                        <p class="project-location">Palo Alto, CA</p>
-                        <p class="project-description">Prototyped Bluetooth-enabled smart helmet system for cyclists, integrating iOS mobile application for real-time navigation, safety alerts, and live hazard detection.</p>
-                        <div class="project-tech">
-                            <span>Swift</span>
-                            <span>iOS</span>
-                            <span>Bluetooth</span>
-                            <span>REST API</span>
-                        </div>
-                                            </div>
                 </div>
 
                 <!-- AI-Powered Server Communication Framework -->
@@ -342,7 +406,7 @@
                     <div class="project-content">
                         <h3>AI-Powered Server Communication Framework</h3>
                         <p class="project-date">2024</p>
-                        <p class="project-description">Developed a system for enabling seamless, intelligent communication between services using a natural language to structured API translation layer, transforming legacy systems into AI-compatible services with minimal modification.</p>
+                        <p class="project-description">A natural-language-to-structured-API translation layer that lets services communicate intelligently, transforming legacy systems into AI-compatible services with minimal modification.</p>
                         <div class="project-tech">
                             <span>Python</span>
                             <span>FastAPI</span>
@@ -350,37 +414,58 @@
                             <span>Docker</span>
                             <span>AWS</span>
                         </div>
-                                            </div>
+                    </div>
                 </div>
 
-                <!-- App Farm -->
+                <!-- BikeSense Project -->
                 <div class="project-card">
                     <div class="project-image">
                         <div class="image-placeholder">
-                            <i class="fas fa-mobile-alt"></i>
+                            <i class="fas fa-bicycle"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>App Farm - Automated App Development Pipeline</h3>
-                        <p class="project-description">Created an end-to-end app development assembly line that streamlines the app development lifecycle, from idea generation to deployment using AI-driven automation, web crawling, and automated deployment.</p>
+                        <h3>BikeSense &mdash; Smart Helmet Navigation System</h3>
+                        <p class="project-date">September 2023 &ndash; Present</p>
+                        <p class="project-location">Palo Alto, CA</p>
+                        <p class="project-description">Bluetooth-enabled smart-helmet prototype for cyclists, integrating an iOS app for real-time navigation, safety alerts, and live hazard detection.</p>
                         <div class="project-tech">
-                            <span>Python</span>
-                            <span>AI</span>
-                            <span>Web Crawling</span>
-                            <span>CI/CD</span>
-                            <span>Cloud Deployment</span>
+                            <span>Swift</span>
+                            <span>iOS</span>
+                            <span>Bluetooth</span>
+                            <span>REST API</span>
                         </div>
-                                            </div>
+                    </div>
+                </div>
+
+                <!-- Ethics and AI Book -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-book"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Ethics and Artificial Intelligence</h3>
+                        <p class="project-date">2023 &bull; Published on Amazon</p>
+                        <p class="project-description">Authored a book on implementing systems to reduce bias in artificial intelligence, covering practical solutions to ethical issues in AI development and deployment.</p>
+                        <div class="project-tech">
+                            <span>AI Ethics</span>
+                            <span>Bias Mitigation</span>
+                            <span>Responsible AI</span>
+                            <span>Technical Writing</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Awards & Leadership Section -->
-    <section id="awards" class="awards">
+    <!-- Leadership & Awards Section -->
+    <section id="leadership" class="awards">
         <div class="container">
             <div class="section-header">
-                <h2 data-text="Achievements">Leadership & Awards</h2>
+                <h2 data-text="Achievements">Leadership &amp; Awards</h2>
                 <div class="underline"></div>
             </div>
             <div class="awards-grid">
@@ -390,10 +475,10 @@
                         <i class="fas fa-trophy"></i>
                     </div>
                     <div class="award-content">
-                        <h3>National Center for Women in Technology (NCWIT) Regional Winner</h3>
+                        <h3>NCWIT Regional Winner</h3>
                         <p class="award-date">2024</p>
                         <p class="award-location">California</p>
-                        <p>Honored for developing innovative machine learning solutions for urban traffic management.</p>
+                        <p>National Center for Women in Technology award, honoring innovative machine learning solutions for urban traffic management.</p>
                     </div>
                 </div>
 
@@ -403,14 +488,14 @@
                         <i class="fas fa-hand-holding-heart"></i>
                     </div>
                     <div class="award-content">
-                        <h3>SAPP: Students Against Period Poverty</h3>
+                        <h3>Students Against Period Poverty (SAPP)</h3>
                         <p class="position">Lead of Tech Team, Palo Alto Chapter</p>
-                        <p class="award-date">2022 - 2024</p>
+                        <p class="award-date">2022 &ndash; 2024</p>
                         <p class="award-location">Palo Alto, CA</p>
                         <ul>
-                            <li>Created and maintained the organization's website to raise awareness about period poverty</li>
-                            <li>Led technical initiatives to improve outreach and impact measurement</li>
-                            <li>Coordinated digital campaigns to support fundraising efforts</li>
+                            <li>Created and maintained the organization's website to raise awareness about period poverty.</li>
+                            <li>Led technical initiatives to improve outreach and impact measurement.</li>
+                            <li>Coordinated digital campaigns to support fundraising efforts.</li>
                         </ul>
                     </div>
                 </div>
@@ -421,17 +506,17 @@
                         <i class="fas fa-users"></i>
                     </div>
                     <div class="award-content">
-                        <h3>Girls Tech Club and AI Club</h3>
+                        <h3>Girls Tech Club &amp; AI Club</h3>
                         <p class="position">President</p>
-                        <p class="award-date">August 2020 - June 2024</p>
+                        <p class="award-date">August 2020 &ndash; June 2024</p>
                         <p class="award-location">Palo Alto, CA</p>
                         <ul>
-                            <li>Led the two clubs, designing and delivering workshops on programming and machine learning, empowering 80+ young women</li>
-                            <li>Directed AI Club, developing curricula on machine learning, neural networks, and ethical AI</li>
+                            <li>Led two clubs, designing and delivering workshops on programming and machine learning, empowering 80+ young women.</li>
+                            <li>Directed the AI Club, developing curricula on machine learning, neural networks, and ethical AI.</li>
                         </ul>
                     </div>
                 </div>
-                
+
                 <!-- TechBright Summer Camp -->
                 <div class="award-item">
                     <div class="award-icon">
@@ -443,13 +528,13 @@
                         <p class="award-date">Summer 2023</p>
                         <p class="award-location">Palo Alto, CA</p>
                         <ul>
-                            <li>Led a summer camp for underprivileged preteen students and directed a 4-person officer team</li>
-                            <li>Taught lessons on cybersecurity and digital art</li>
-                            <li>Developed curriculum to make technology accessible to students from diverse backgrounds</li>
+                            <li>Led a summer camp for underprivileged preteen students and directed a 4-person officer team.</li>
+                            <li>Taught lessons on cybersecurity and digital art.</li>
+                            <li>Developed curriculum to make technology accessible to students from diverse backgrounds.</li>
                         </ul>
                     </div>
                 </div>
-                
+
                 <!-- Tarangini School of Dance -->
                 <div class="award-item">
                     <div class="award-icon">
@@ -457,31 +542,31 @@
                     </div>
                     <div class="award-content">
                         <h3>Tarangini School of Dance</h3>
-                        <p class="position">Student & Assistant Instructor</p>
-                        <p class="award-date">2010 - Present</p>
+                        <p class="position">Student &amp; Assistant Instructor</p>
+                        <p class="award-date">2010 &ndash; Present</p>
                         <p class="award-location">Palo Alto, CA</p>
                         <ul>
-                            <li>Studied Kathak for the past 14 years, performing in bi-annual performances</li>
-                            <li>Lead lessons on basic movements and footwork for younger students</li>
-                            <li>Helped organize cultural events and performances</li>
+                            <li>Studied Kathak for 14 years, performing in bi-annual showcases.</li>
+                            <li>Leads lessons on basic movements and footwork for younger students.</li>
+                            <li>Helped organize cultural events and performances.</li>
                         </ul>
                     </div>
                 </div>
-                
+
                 <!-- Panda Volleyball Club and Varsity -->
                 <div class="award-item">
                     <div class="award-icon">
                         <i class="fas fa-volleyball-ball"></i>
                     </div>
                     <div class="award-content">
-                        <h3>Panda Volleyball Club and Varsity</h3>
-                        <p class="position">Player & Technical Contributor</p>
-                        <p class="award-date">2020 - 2024</p>
+                        <h3>Panda Volleyball Club &amp; Varsity</h3>
+                        <p class="position">Player &amp; Technical Contributor</p>
+                        <p class="award-date">2020 &ndash; 2024</p>
                         <p class="award-location">Palo Alto, CA</p>
                         <ul>
-                            <li>Played on club and school teams as a key pin hitter</li>
-                            <li>Contributed to coach's new club by helping with website design and advertisement</li>
-                            <li>Applied technical skills to enhance team visibility and recruitment</li>
+                            <li>Played on club and school teams as a key pin hitter.</li>
+                            <li>Supported the coach's new club with website design and advertisement.</li>
+                            <li>Applied technical skills to enhance team visibility and recruitment.</li>
                         </ul>
                     </div>
                 </div>
@@ -501,14 +586,19 @@
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i>
                         <h3>Email</h3>
-                        <p><a href="mailto:sv526@cornell.edu">sv526@cornell.edu</a></p>
+                        <p><a href="mailto:sharvariv1@gmail.com">sharvariv1@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+16502728751">650-272-8751</a></p>
                     </div>
                     <div class="contact-item">
                         <i class="fab fa-linkedin"></i>
                         <h3>LinkedIn</h3>
-                        <p><a href="https://www.linkedin.com/in/sharvari-vartak-828406219/" target="_blank">linkedin.com/in/sharvari-vartak-828406219</a></p>
+                        <p><a href="https://www.linkedin.com/in/sharvari-vartak-828406219/" target="_blank" rel="noopener">linkedin.com/in/sharvari-vartak</a></p>
                     </div>
-                                        <div class="contact-item">
+                    <div class="contact-item">
                         <i class="fas fa-map-marker-alt"></i>
                         <h3>Location</h3>
                         <p>Ithaca, NY</p>
@@ -545,7 +635,7 @@
             <div class="footer-content">
                 <div class="footer-logo">
                     <h3>Sharvari Vartak</h3>
-                    <p>Computer Science Student & AI Enthusiast</p>
+                    <p>Computer Science @ Cornell &bull; AI / ML</p>
                 </div>
                 <div class="footer-links">
                     <a href="#home">Home</a>
@@ -554,15 +644,16 @@
                     <a href="#experience">Experience</a>
                     <a href="#projects">Projects</a>
                     <a href="#research">Research</a>
+                    <a href="#leadership">Leadership</a>
                     <a href="#contact">Contact</a>
                 </div>
                 <div class="footer-social">
-                    <a href="https://www.linkedin.com/in/sharvari-vartak-828406219/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                                                            <a href="mailto:sv526@cornell.edu"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/sharvari-vartak-828406219/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:sharvariv1@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Sharvari Vartak. All Rights Reserved.</p>
+                <p>&copy; <span id="year"></span> Sharvari Vartak. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
